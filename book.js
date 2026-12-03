@@ -133,7 +133,14 @@
     $("#bar").style.width = Math.round((n / total) * 100) + "%";
     $("#loadtext").textContent = `Loading pages ${n} / ${total}`;
   };
-  manager.onError = (url) => failed.push(url);
+  manager.onError = (url) => {
+    failed.push(url);
+    // 弱网丢包：本轮内整流一次，避免停在“图片无法加载”
+    if (!sessionStorage.getItem("sz-retry") && failed.length > 2) {
+      sessionStorage.setItem("sz-retry", "1");
+      setTimeout(() => location.reload(), 1400);
+    }
+  };
   function tex(url, srgb, repeat) {
     const t = texLoader.load(url);
     t.anisotropy = maxAniso;
