@@ -250,7 +250,7 @@
   bookRoot.add(book);
   scene.add(bookRoot);
 
-  // desk: pale linen table
+  // desk: dark wool felt
   const feltTex = tex("assets/paper/felt.webp", false, [16, 16]);
   const desk = new THREE.Mesh(
     new THREE.PlaneGeometry(60, 60),
