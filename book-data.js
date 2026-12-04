@@ -11,133 +11,133 @@ window.PHOTOBOOK = {
     {
       "id": "s01",
       "left": {
-        "file": "02-Day01-L.webp",
-        "alt": "10.17 福州上下杭 左页"
+        "file": "02-full-34.webp",
+        "alt": "02-full-34"
       },
       "right": {
-        "file": "03-Day01-R.webp",
-        "alt": "10.17 福州上下杭 右页"
+        "file": "03-Day01-L.webp",
+        "alt": "03-Day01-L"
       }
     },
     {
       "id": "s02",
       "left": {
-        "file": "04-full-34.webp",
-        "alt": "整页大图 福州拱窗"
+        "file": "04-Day01-R.webp",
+        "alt": "04-Day01-R"
       },
       "right": {
-        "file": "05-Day02-L.webp",
-        "alt": "10.18 三坊七巷 左页"
+        "file": "05-full-09.webp",
+        "alt": "05-full-09"
       }
     },
     {
       "id": "s03",
       "left": {
-        "file": "06-Day02-R.webp",
-        "alt": "10.18 博物院 右页"
+        "file": "06-Day02-L.webp",
+        "alt": "06-Day02-L"
       },
       "right": {
-        "file": "07-full-17.webp",
-        "alt": "整页大图 展厅陶俑"
+        "file": "07-Day02-R.webp",
+        "alt": "07-Day02-R"
       }
     },
     {
       "id": "s04",
       "left": {
-        "file": "08-Day03-L.webp",
-        "alt": "10.19 平潭北部湾 左页"
+        "file": "08-full-16.webp",
+        "alt": "08-full-16"
       },
       "right": {
-        "file": "09-Day03-R.webp",
-        "alt": "10.19 北部湾 右页"
+        "file": "09-full-20.webp",
+        "alt": "09-full-20"
       }
     },
     {
       "id": "s05",
       "left": {
-        "file": "10-full-02.webp",
-        "alt": "整页大图 树影蓝天"
+        "file": "10-Day03-L.webp",
+        "alt": "10-Day03-L"
       },
       "right": {
-        "file": "11-Day04-L.webp",
-        "alt": "10.20 平潭坛南湾 左页"
+        "file": "11-Day03-R.webp",
+        "alt": "11-Day03-R"
       }
     },
     {
       "id": "s06",
       "left": {
-        "file": "12-Day04-R.webp",
-        "alt": "10.20 坛南湾 右页"
+        "file": "12-full-22.webp",
+        "alt": "12-full-22"
       },
       "right": {
-        "file": "13-full-20.webp",
-        "alt": "整页大图 海上风车"
+        "file": "13-Day04-L.webp",
+        "alt": "13-Day04-L"
       }
     },
     {
       "id": "s07",
       "left": {
-        "file": "14-Day05-L.webp",
-        "alt": "10.21 泉州西街 左页"
+        "file": "14-Day04-R.webp",
+        "alt": "14-Day04-R"
       },
       "right": {
-        "file": "15-Day05-R.webp",
-        "alt": "10.21 西街 右页"
+        "file": "15-full-01.webp",
+        "alt": "15-full-01"
       }
     },
     {
       "id": "s08",
       "left": {
-        "file": "16-full-22.webp",
-        "alt": "整页大图 海岛悬崖"
+        "file": "16-full-11.webp",
+        "alt": "16-full-11"
       },
       "right": {
-        "file": "17-Day06-L.webp",
-        "alt": "10.22 泉州蟳埔 左页"
+        "file": "17-Day05-L.webp",
+        "alt": "17-Day05-L"
       }
     },
     {
       "id": "s09",
       "left": {
-        "file": "18-Day06-R.webp",
-        "alt": "10.22 梧林 右页"
+        "file": "18-Day05-R.webp",
+        "alt": "18-Day05-R"
       },
       "right": {
-        "file": "19-full-01.webp",
-        "alt": "整页大图 西街双塔"
+        "file": "19-full-28.webp",
+        "alt": "19-full-28"
       }
     },
     {
       "id": "s10",
       "left": {
-        "file": "20-Day07-L.webp",
-        "alt": "10.23 晋江五店市 左页"
+        "file": "20-Day06-L.webp",
+        "alt": "20-Day06-L"
       },
       "right": {
-        "file": "21-Day07-R.webp",
-        "alt": "10.23 五店市 右页"
+        "file": "21-Day06-R.webp",
+        "alt": "21-Day06-R"
       }
     },
     {
       "id": "s11",
       "left": {
-        "file": "22-full-11.webp",
-        "alt": "整页大图 红砖窄巷"
+        "file": "22-full-08.webp",
+        "alt": "22-full-08"
       },
       "right": {
-        "file": "23-full-28.webp",
-        "alt": "整页大图 庙内戏偶"
+        "file": "23-full-23.webp",
+        "alt": "23-full-23"
       }
     },
     {
       "id": "s12",
       "left": {
-        "file": "24-full-08.webp",
-        "alt": "整页大图 麒麟照壁"
+        "file": "24-Day07-L.webp",
+        "alt": "24-Day07-L"
       },
       "right": {
-        "file": "25-full-23.webp",
-        "alt": "整页大图 闽南菜桌"
+        "file": "25-Day07-R.webp",
+        "alt": "25-Day07-R"
       }
     },
     {
