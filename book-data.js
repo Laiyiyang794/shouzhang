@@ -1,127 +1,170 @@
-// 《向海手账》— 10 spreads, leaves in assets/pages/
 window.PHOTOBOOK = {
-  "id": "shouzhang",
+  "id": "xianghai-shouzhang",
   "title": "向海手账",
   "pageWidth": 1500,
   "pageHeight": 2000,
   "frontCover": {
-    "file": "cover-front.webp",
-    "alt": "《向海手账》封面：西街双塔的卡纸与纸胶带"
+    "file": "01-cover.webp",
+    "alt": "封面 向海手账"
   },
   "spreads": [
     {
       "id": "s01",
       "left": {
-        "file": "01-title.webp",
-        "alt": "左页：扉页：向海手账"
+        "file": "02-Day01-L.webp",
+        "alt": "10.17 福州上下杭 左页"
       },
       "right": {
-        "file": "02-intro.webp",
-        "alt": "右页：写在前面"
+        "file": "03-Day01-R.webp",
+        "alt": "10.17 福州上下杭 右页"
       }
     },
     {
       "id": "s02",
       "left": {
-        "file": "03-Day01-L.webp",
-        "alt": "左页：10.17 福州·上下杭｜石教堂与老街洋楼"
+        "file": "04-full-34.webp",
+        "alt": "整页大图 福州拱窗"
       },
       "right": {
-        "file": "04-Day01-R.webp",
-        "alt": "右页：10.17 福州·上下杭｜骑楼与山墙"
+        "file": "05-Day02-L.webp",
+        "alt": "10.18 三坊七巷 左页"
       }
     },
     {
       "id": "s03",
       "left": {
-        "file": "05-Day02-L.webp",
-        "alt": "左页：10.18 福州·三坊七巷｜看展的一天"
+        "file": "06-Day02-R.webp",
+        "alt": "10.18 博物院 右页"
       },
       "right": {
-        "file": "06-Day02-R.webp",
-        "alt": "右页：10.18 福州·博物院｜陶俑与织物"
+        "file": "07-full-17.webp",
+        "alt": "整页大图 展厅陶俑"
       }
     },
     {
       "id": "s04",
       "left": {
-        "file": "07-Day03-L.webp",
-        "alt": "左页：10.19 平潭·北部湾｜风车与海湾"
+        "file": "08-Day03-L.webp",
+        "alt": "10.19 平潭北部湾 左页"
       },
       "right": {
-        "file": "08-Day03-R.webp",
-        "alt": "右页：10.19 平潭·北部湾｜过桥与石头厝"
+        "file": "09-Day03-R.webp",
+        "alt": "10.19 北部湾 右页"
       }
     },
     {
       "id": "s05",
       "left": {
-        "file": "09-Day04-L.webp",
-        "alt": "左页：10.20 平潭·仙人井｜井底打雷"
+        "file": "10-full-02.webp",
+        "alt": "整页大图 树影蓝天"
       },
       "right": {
-        "file": "10-Day04-R.webp",
-        "alt": "右页：10.20 平潭·坛南湾｜礁石与雪糕"
+        "file": "11-Day04-L.webp",
+        "alt": "10.20 平潭坛南湾 左页"
       }
     },
     {
       "id": "s06",
       "left": {
-        "file": "11-Day05-L.webp",
-        "alt": "左页：10.21 泉州·西街｜双塔在暮色里亮起来"
+        "file": "12-Day04-R.webp",
+        "alt": "10.20 坛南湾 右页"
       },
       "right": {
-        "file": "12-Day05-R.webp",
-        "alt": "右页：10.21 泉州·开元寺｜钟声很轻"
+        "file": "13-full-20.webp",
+        "alt": "整页大图 海上风车"
       }
     },
     {
       "id": "s07",
       "left": {
-        "file": "13-Day06-L.webp",
-        "alt": "左页：10.22 泉州·蟳埔｜插满花的阿姨"
+        "file": "14-Day05-L.webp",
+        "alt": "10.21 泉州西街 左页"
       },
       "right": {
-        "file": "14-Day06-R.webp",
-        "alt": "右页：10.22 泉州·梧林｜戏偶与钟楼"
+        "file": "15-Day05-R.webp",
+        "alt": "10.21 西街 右页"
       }
     },
     {
       "id": "s08",
       "left": {
-        "file": "15-Day07-L.webp",
-        "alt": "左页：10.23 晋江·五店市｜被摸亮的麒麟照壁"
+        "file": "16-full-22.webp",
+        "alt": "整页大图 海岛悬崖"
       },
       "right": {
-        "file": "16-Day07-R.webp",
-        "alt": "右页：10.23 晋江·五店市｜最后一顿"
+        "file": "17-Day06-L.webp",
+        "alt": "10.22 泉州蟳埔 左页"
       }
     },
     {
       "id": "s09",
       "left": {
-        "file": "17-scatter.webp",
-        "alt": "左页：散页：洗出来还没贴的"
+        "file": "18-Day06-R.webp",
+        "alt": "10.22 梧林 右页"
       },
       "right": {
-        "file": "18-after.webp",
-        "alt": "右页：后记"
+        "file": "19-full-01.webp",
+        "alt": "整页大图 西街双塔"
       }
     },
     {
       "id": "s10",
       "left": {
-        "file": "19-colophon.webp",
-        "alt": "左页：版权页"
+        "file": "20-Day07-L.webp",
+        "alt": "10.23 晋江五店市 左页"
       },
       "right": {
-        "file": "20-blank.webp",
-        "alt": "右页：剩下的空白"
+        "file": "21-Day07-R.webp",
+        "alt": "10.23 五店市 右页"
+      }
+    },
+    {
+      "id": "s11",
+      "left": {
+        "file": "22-full-11.webp",
+        "alt": "整页大图 红砖窄巷"
+      },
+      "right": {
+        "file": "23-full-28.webp",
+        "alt": "整页大图 庙内戏偶"
+      }
+    },
+    {
+      "id": "s12",
+      "left": {
+        "file": "24-full-08.webp",
+        "alt": "整页大图 麒麟照壁"
+      },
+      "right": {
+        "file": "25-full-23.webp",
+        "alt": "整页大图 闽南菜桌"
+      }
+    },
+    {
+      "id": "s13",
+      "left": {
+        "file": "26-full-25.webp",
+        "alt": "整页大图 老街树荫"
+      },
+      "right": {
+        "file": "27-list.webp",
+        "alt": "画卡清单"
+      }
+    },
+    {
+      "id": "s14",
+      "left": {
+        "file": "28-scatter.webp",
+        "alt": "洗出来还没贴的实拍"
+      },
+      "right": {
+        "file": "29-after.webp",
+        "alt": "后记"
       }
     }
   ],
   "backCover": {
-    "file": "cover-back.webp",
-    "alt": "封底：手账版权与印章"
+    "file": "30-colophon.webp",
+    "alt": "版权页"
   }
 };
